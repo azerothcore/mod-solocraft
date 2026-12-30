@@ -3,6 +3,7 @@
 #include "utils/Utils.h"
 #include "Chat.h"
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "Group.h"
 #include "InstanceScript.h"
 #include "Log.h"
